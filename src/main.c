@@ -30,8 +30,6 @@
  */
 #include "S32K144.h"
 
-#include <stdio.h>
-
 static void clocks_init(void)
 {
 	IP_PCC->PCCn[PCC_PORTD_INDEX] |= PCC_PCCn_CGC_MASK;
