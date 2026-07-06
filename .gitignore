@@ -1,0 +1,25 @@
+# Build output
+Debug/
+Debug_FLASH/
+Release/
+
+# Object files
+*.o
+*.d
+
+# Executables
+*.elf
+*.bin
+*.hex
+*.map
+*.srec
+
+# Log files
+*.log
+
+# Eclipse metadata
+.metadata/
+
+# OS files
+Thumbs.db
+.DS_Store
