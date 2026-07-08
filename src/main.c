@@ -64,3 +64,4 @@ int main(void)
 	gpio_init();
 	ftm0_init();
 }
+
